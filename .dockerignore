@@ -1,0 +1,8 @@
+**/__pycache__
+**/.venv
+**/venv
+**/node_modules
+backend/tts_models
+.git
+.env
+*.pyc

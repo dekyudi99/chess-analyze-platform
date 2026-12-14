@@ -1,0 +1,9 @@
+services:
+  chess-platform:
+    build: .
+    container_name: chess-analysis-studio
+    ports:
+      - "8000:8000"
+    environment:
+      - STOCKFISH_PATH=/usr/games/stockfish
+    restart: unless-stopped
